@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Sheyla's Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Course Projects</h1>
+        <p>A curated collection of websites and design assignments from MART 145</p>
+        
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About Me</a>
+            <div class="dropdown">
+                <button class="dropbtn" type="button">Quick Project Links ▾</button>
+                <div class="dropdown-content">
+                    <a href="fivepagews/index.html">5-Page Wedding Site</a>
+                    <a href="bootstrapws/index.html">Bootstrap Website</a>
+                    <a href="imagery/index.html">Imagery Examples</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Featured Work & Explanations</h2>
+
+            <div class="project-card">
+                <h3>1. 5-Page Wedding Website & RSVP Form (HTML5 & External CSS)</h3>
+                <p><strong>Requirements & Implementation:</strong> For this project, I designed and built a multi-page wedding celebration website housed in its own folder. I met the requirements by creating six connected HTML5 pages styled by one external stylesheet, embedding pre-sized photographs, and adding a functional GET-method RSVP registration form.</p>
+                <p><strong>What I Learned:</strong> I learned how to organize multi-page navigation menus consistently, maintain visual cohesion across pages using external CSS, and observe form submissions via URL query strings.</p>
+                <a href="fivepagews/index.html" class="btn">View 5-Page Website →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>2. Bootstrap Responsive Website</h3>
+                <p><strong>Requirements & Implementation:</strong> This assignment required creating a responsive website in its own subfolder using the Bootstrap 5 CSS and JavaScript framework.</p>
+                <p><strong>What I Learned:</strong> Working with Bootstrap taught me how responsive grid columns, cards, navigation bars, and alert components automatically adapt to mobile and desktop screen sizes.</p>
+                <a href="bootstrapws/index.html" class="btn">View Bootstrap Website →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>3. Web Imagery Examples</h3>
+                <p><strong>Requirements & Implementation:</strong> This assignment focused on preparing, cropping, rotating, and resizing web images prior to uploading so they display cleanly without HTML sizing attributes.</p>
+                <p><strong>What I Learned:</strong> I learned how to select appropriate web image file formats (JPEG/PNG) and resize raster graphics to exact pixel dimensions before embedding them in HTML.</p>
+                <a href="imagery/index.html" class="btn">View Imagery Examples →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>4. What Is New in My Portfolio <span class="new-badge">NEW FEATURE</span></h3>
+                <p><strong>New Feature Added:</strong> For my final portfolio, I built an interactive <strong>CSS Hover Dropdown Navigation Menu</strong> ("Quick Project Links") inside the main navigation bar across all portfolio pages.</p>
+                <p><strong>How It Works:</strong> Using nested HTML <code><div></code> containers and CSS <code>:hover</code> pseudo-classes with <code>position: absolute</code>, hovering over the dropdown button reveals direct links to all three project subfolders while keeping the main navigation bar clean.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sheyla • MART 145 Web Design Portfolio</p>
+    </footer>
+
+</body>
+</html>
