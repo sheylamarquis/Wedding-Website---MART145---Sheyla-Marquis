@@ -1,0 +1,151 @@
+/* General Portfolio Layout */
+body {
+    font-family: 'Georgia', 'Palatino', serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2b3a4e;
+    color: #ffffff;
+    padding: 30px 20px 0 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.4em;
+}
+
+header p {
+    color: #cbd5e0;
+    margin: 8px 0 25px 0;
+}
+
+/* Navigation Bar + "Something New" Dropdown Menu */
+.navbar {
+    background-color: #1a2533;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar a {
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dropdown {
+    overflow: hidden;
+}
+
+.dropdown .dropbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    padding: 14px 20px;
+    background-color: inherit;
+    font-family: inherit;
+    font-weight: bold;
+    margin: 0;
+    cursor: pointer;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: #4a627a;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: #2b3a4e;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #e2e8f0;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Main Content Containers */
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #2b3a4e;
+    border-bottom: 2px solid #cbd5e0;
+    padding-bottom: 8px;
+}
+
+.project-card {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e0;
+    border-left: 5px solid #4a627a;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #1a2533;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #4a627a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #2b3a4e;
+}
+
+.new-badge {
+    background-color: #d97706;
+    color: #ffffff;
+    font-size: 0.75em;
+    padding: 3px 8px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #718096;
+    font-size: 0.9em;
+}
